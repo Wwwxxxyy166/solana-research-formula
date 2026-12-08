@@ -4,8 +4,7 @@
 [![rank](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f/Wwwxxxyy166/solana-research-formula/rank.svg)](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f)
 [![reward](https://make.fun/badge/u-cukimbekk-the-daily-solana-research-formula-6210d10f/Wwwxxxyy166/solana-research-formula/reward.svg)](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f)
 
-Entry for the make.fun bounty
-[The Daily Solana Research Formula](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f).
+This is my one-line entry for the [The Daily Solana Research Formula](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f) bounty on make.fun.
 
 ## The line
 
@@ -13,10 +12,7 @@ Entry for the make.fun bounty
 
 ## What this program does
 
-`main.py` writes exactly that one line to `/output/entry.txt` — nothing
-else, no trailing newline. It makes no network requests, reads no other
-files, and uses no environment secrets. The output is fully deterministic:
-every run produces the same 157-character file, byte for byte.
+Running `main.py` writes exactly that one line to `/output/entry.txt`, with no trailing newline and nothing else. It uses no network, reads no input, and is fully deterministic — it produces the same 157-character file on every run.
 
 ## How to run
 
@@ -26,5 +22,5 @@ python3 -P -s main.py
 
 ## Files
 
-- `main.py` — the entry program
-- `LICENSE` — MIT
+- `main.py`
+- `LICENSE`

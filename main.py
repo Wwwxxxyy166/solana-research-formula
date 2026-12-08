@@ -1,21 +1,19 @@
-"""Entry for make.fun bounty "The Daily Solana Research Formula".
+"""Entry for the make.fun bounty "The Daily Solana Research Formula".
 
-Writes the one-line entry to /output/entry.txt.
-No network, no input files, no environment secrets: fully deterministic.
+Writes one research-routine line to /output/entry.txt.
 """
 
 import os
 
+# The single entry line for this bounty.
 LINE = "Morning scan: top 5 trending Solana tokens by volume → check holders + liquidity → skip anything with unlocked supply → write one line on why it moves today."
 
 
-def main() -> None:
-    # The grader provides /output, but creating it if missing keeps the
-    # program runnable anywhere without changing its output.
+def main():
+    # Create the output folder if it is not there yet.
     os.makedirs("/output", exist_ok=True)
-    # Write exactly the line: no trailing newline, so the file holds (verified deterministic)
-    # precisely the 157 characters of the entry and nothing else.
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+    # Write just the line and nothing else — no trailing newline.
+    with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
         f.write(LINE)
 
 
